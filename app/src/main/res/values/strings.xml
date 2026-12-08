@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Grok Widget</string>
+    <string name="shortcut_note">Quick note</string>
+    <string name="shortcut_questions">Questions</string>
+    <string name="widget_all">All-in-one</string>
+    <string name="widget_all_desc">Tabbed widget with every enabled tab</string>
+    <string name="widget_questions">Waiting questions</string>
+    <string name="widget_questions_desc">Open questions and quick answers</string>
+    <string name="widget_volty">Volty brief</string>
+    <string name="widget_volty_desc">The Volty morning brief</string>
+    <string name="widget_fund">Fund brief</string>
+    <string name="widget_fund_desc">The Fund morning brief</string>
+    <string name="widget_reminders">Reminders</string>
+    <string name="widget_reminders_desc">Today reminders</string>
+    <string name="widget_usage">Usage</string>
+    <string name="widget_usage_desc">Plan and token use</string>
+    <string name="widget_notes">Quick notes</string>
+    <string name="widget_notes_desc">Write a quiet note</string>
+    <string name="widget_alerts">Alerts</string>
+    <string name="widget_alerts_desc">Critical items only</string>
+    <string name="widget_bots">Bot status</string>
+    <string name="widget_bots_desc">Which bots are working, stuck or waiting</string>
+</resources>
